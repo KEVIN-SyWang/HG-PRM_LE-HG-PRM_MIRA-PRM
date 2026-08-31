@@ -1,0 +1,5 @@
+environment,title,height,width,start_row,start_col,n_targets,closure
+regular,Regular BESS,160,220,80,12,6,none
+cross_zone,Cross-zone BESS,160,220,145,18,6,none
+bottleneck,Bottleneck BESS,160,220,145,18,6,none
+dynamic,Maintenance-change BESS (gate closed),160,220,145,18,6,Gate closure

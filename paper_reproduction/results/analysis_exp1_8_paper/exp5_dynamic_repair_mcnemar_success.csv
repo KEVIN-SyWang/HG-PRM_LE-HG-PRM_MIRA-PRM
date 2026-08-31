@@ -1,0 +1,4 @@
+closure,comparison,n_paired_missions,success_definition,proposed_only_success,baseline_only_success,discordant_pairs,mcnemar_exact_p,holm_mcnemar_p,significant
+gate_lower,local_repair vs full_rebuild,20,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+gate_upper,local_repair vs full_rebuild,20,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+pcs_aisle,local_repair vs full_rebuild,20,all configured planner seeds succeed,0,0,0,1.0,1.0,False

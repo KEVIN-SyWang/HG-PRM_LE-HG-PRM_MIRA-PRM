@@ -1,0 +1,4 @@
+comparison,analysis_unit,n_pairs,evidence_grade,mean_success_rate_difference,difference_ci95_low,difference_ci95_high,rank_biserial,wilcoxon_stat,wilcoxon_p,holm_wilcoxon_p,significant
+MIRA-PRM vs Feedback-only,mission seed-aggregated success rate,12,inferential,0.0069444444444444475,0.0,0.020833333333333343,1.0,0.0,1.0,1.0,False
+MIRA-PRM vs Mission-only,mission seed-aggregated success rate,12,inferential,0.02777777777777779,0.0069444444444444475,0.04861111111111113,1.0,0.0,0.125,0.25,False
+MIRA-PRM vs PRM,mission seed-aggregated success rate,12,inferential,0.21527777777777782,0.16666666666666666,0.2638888888888889,1.0,0.0,0.00048828125,0.00146484375,True

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roadmap-planners-research"
+version = "1.1.0"
+description = "Research implementations of HG-PRM, LE-HG-PRM, and MIRA-PRM for 2-D occupancy-grid path planning."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = [
+  "robot path planning",
+  "probabilistic roadmap",
+  "PRM",
+  "HG-PRM",
+  "LE-HG-PRM",
+  "MIRA-PRM",
+  "sampling-based planning",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

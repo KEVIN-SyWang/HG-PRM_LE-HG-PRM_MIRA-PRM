@@ -1,0 +1,21 @@
+map,n_targets,pattern,comparison_scope,comparison,analysis_unit,n_pairs,evidence_grade,mean_success_rate_difference,difference_ci95_low,difference_ci95_high,rank_biserial,wilcoxon_stat,wilcoxon_p,holm_wilcoxon_p,significant
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs A*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs HG-PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs PRM*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs A*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs HG-PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs PRM*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs A*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs HG-PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs PRM*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs A*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs HG-PRM,mission seed-aggregated success rate,50,inferential,0.0016666666666666674,0.0,0.005000000000000002,1.0,0.0,0.31731050786291415,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs PRM,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs PRM*,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False

@@ -1,0 +1,21 @@
+map,n_targets,pattern,comparison_scope,comparison,n_paired_missions,success_definition,proposed_only_success,baseline_only_success,discordant_pairs,mcnemar_exact_p,holm_mcnemar_p,significant
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs A*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs HG-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,alternating,configured_profile_distribution,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs A*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs HG-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,clustered,configured_profile_distribution,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs A*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs HG-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,cross_zone,configured_profile_distribution,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs A*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs HG-PRM,50,all configured planner seeds succeed,1,0,1,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs LE-HG-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+cross_zone,8,distributed,configured_profile_distribution,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False

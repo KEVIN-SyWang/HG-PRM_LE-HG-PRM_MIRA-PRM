@@ -1,0 +1,17 @@
+factor,reference_level,comparison,analysis_unit,n_pairs,evidence_grade,mean_success_rate_difference,difference_ci95_low,difference_ci95_high,rank_biserial,wilcoxon_stat,wilcoxon_p,holm_wilcoxon_p,significant
+epsilon_uniform,0.15,0.15 vs 0.05,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+epsilon_uniform,0.15,0.15 vs 0.1,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+epsilon_uniform,0.15,0.15 vs 0.2,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+epsilon_uniform,0.15,0.15 vs 0.3,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+feedback_threshold,0.12,0.12 vs 0.04,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+feedback_threshold,0.12,0.12 vs 0.08,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+feedback_threshold,0.12,0.12 vs 0.18,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+feedback_threshold,0.12,0.12 vs 0.26,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+mission_mass,0.54,0.54 vs 0.3,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+mission_mass,0.54,0.54 vs 0.42,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+mission_mass,0.54,0.54 vs 0.64,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+mission_mass,0.54,0.54 vs 0.74,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+refinement_budget,36.0,36 vs 16,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+refinement_budget,36.0,36 vs 24,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+refinement_budget,36.0,36 vs 52,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+refinement_budget,36.0,36 vs 8,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False

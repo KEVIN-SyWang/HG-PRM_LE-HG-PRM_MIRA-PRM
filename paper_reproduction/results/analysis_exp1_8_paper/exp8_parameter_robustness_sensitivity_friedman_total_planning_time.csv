@@ -1,0 +1,5 @@
+factor,reference_level,metric,analysis_unit,n_pairs,n_algorithms,statistic,p_value,kendall_w,evidence_grade,holm_p_value
+epsilon_uniform,0.15,total_planning_time,mission mean over planner seeds,20,5,10.879999999999995,0.02794627226355855,0.13599999999999995,inferential,0.02794627226355855
+feedback_threshold,0.12,total_planning_time,mission mean over planner seeds,20,5,50.19999999999999,3.2798124611052446e-10,0.6274999999999998,inferential,1.3119249844420978e-09
+mission_mass,0.54,total_planning_time,mission mean over planner seeds,20,5,18.720000000000027,0.0008919970227012743,0.23400000000000035,inferential,0.0017839940454025486
+refinement_budget,36.0,total_planning_time,mission mean over planner seeds,20,5,31.19999999999999,2.7868536997928163e-06,0.38999999999999985,inferential,8.360561099378448e-06

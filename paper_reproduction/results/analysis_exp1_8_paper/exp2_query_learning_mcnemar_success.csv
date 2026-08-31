@@ -1,0 +1,4 @@
+comparison,n_paired_missions,success_definition,proposed_only_success,baseline_only_success,discordant_pairs,mcnemar_exact_p,holm_mcnemar_p,significant
+MIRA-PRM vs Feedback-only,12,all configured planner seeds succeed,1,0,1,1.0,1.0,False
+MIRA-PRM vs Mission-only,12,all configured planner seeds succeed,4,0,4,0.125,0.25,False
+MIRA-PRM vs PRM,12,all configured planner seeds succeed,12,0,12,0.00048828125,0.00146484375,True

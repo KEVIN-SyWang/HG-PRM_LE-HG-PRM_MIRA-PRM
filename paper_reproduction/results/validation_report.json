@@ -1,0 +1,17 @@
+{
+  "development_rows": 142448,
+  "experiment_rows": {
+    "exp1_mission_scale": 50400,
+    "exp2_query_learning": 27648,
+    "exp3_matched_budget": 25200,
+    "exp4_target_distribution": 14400,
+    "exp5_dynamic_repair": 7680,
+    "exp6_ablation": 6000,
+    "exp7_extended_benchmark": 7920,
+    "exp8_parameter_robustness": 3200
+  },
+  "frozen_rows": 864,
+  "raw_checksums_unchanged": true,
+  "paired_mission_rows": 144,
+  "validated_comparison_figures": 138
+}

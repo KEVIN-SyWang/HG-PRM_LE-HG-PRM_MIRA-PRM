@@ -1,0 +1,107 @@
+{
+  "analysis_revision": "map-mission-inference-alignment",
+  "analysis_schema": "confirmation_statistics_map_mission_map_mission",
+  "bootstrap": {
+    "confidence": 0.95,
+    "resamples": 20000,
+    "seed": 20260827,
+    "statistic_recomputed_each_resample": true,
+    "stratification": "map_family",
+    "unit": "complete map cluster"
+  },
+  "continuous_estimand": "median of map-by-mission medians of exactly seed-paired common-success effects",
+  "continuous_test": "two-sided paired sign-flip with one sign per map and the paper-facing statistic recomputed",
+  "gates": {
+    "clearance": "zero safety counters and both mission-level clearance CI lower bounds >-0.25 cell",
+    "path": "mission-level median >=0.5%, stratified map-cluster CI lower >0, Holm p<.05",
+    "speed": "mission-level median >=10%, stratified map-cluster CI lower >5%, Holm p<.05, PAR-2 improvement CI lower >=-5%",
+    "success": "preregistered 5/5 endpoint not testable; 3/3 retained as secondary"
+  },
+  "generated_utc": "2026-09-09T07:17:37.913939+00:00",
+  "independent_cluster": "map_hash",
+  "multiplicity": "Holm within metric family; minimum and p05 clearance share one joint family",
+  "outputs": {
+    "MANUSCRIPT_UPDATES_REQUIRED.md": {
+      "bytes": 2792,
+      "sha256": "09073044f9bb27eef051fc0fd5d26002d39144ec540314bb667cd891f1fb3e4e"
+    },
+    "README.md": {
+      "bytes": 1618,
+      "sha256": "c594fc2597a3d090b861fa59a5d1e3c91b3711ab2e38b555291f9fe1ff66c0ce"
+    },
+    "Table4_map_mission_results.csv": {
+      "bytes": 5116,
+      "sha256": "3917262471f32db511c749fb87b758d28ca760714593094b422ab7dc19981975"
+    },
+    "algorithm_mission_summary.csv": {
+      "bytes": 185635,
+      "sha256": "e7aef8403c4cde4bb9541af78573ec59f5174e351f36d82cd7ca50c150fd373d"
+    },
+    "claim_status.csv": {
+      "bytes": 3949,
+      "sha256": "d273a5ffff153b0dc4391610626692ca358214af270d3ae410cb255735dba905"
+    },
+    "map_summary.csv": {
+      "bytes": 23667,
+      "sha256": "ace67ebee2d8d59fed5008de127743fff7626647122f7f9b8b1c214837882208"
+    },
+    "pairwise_mission_effects.csv": {
+      "bytes": 59717,
+      "sha256": "188f46116b98fd8848c0e0edf4a2d01db328666488cd03cf116099d1c5a7024f"
+    },
+    "pairwise_results.csv": {
+      "bytes": 7884,
+      "sha256": "2a7249852a476c6e3e84382758c8ff737306475abc19ac2c1677085229c5bc26"
+    },
+    "resource_budget_summary.csv": {
+      "bytes": 2235,
+      "sha256": "8beb051cea4b6d917df62172581c89c93d11fa0473c8aa044375e3bb978a7cea"
+    },
+    "sensitivity_strict_3of3_results.csv": {
+      "bytes": 5043,
+      "sha256": "75c14b935b3a18f5d9e6f6498dd383c8eab1bc3b01f2f285ae4404e58fd559d7"
+    }
+  },
+  "overall_claim_status": "not_proven",
+  "paired_unit": "campaign/map/mission/mission_seed/route/budget/baseline after within-mission planner-seed aggregation",
+  "par2_estimand": "ratio of aggregate mission-level mean penalised seconds; each failed seed receives 2*frozen timeout",
+  "preflight": {
+    "campaign_rows": {
+      "matched_resident": 216,
+      "unseen_core": 576
+    },
+    "contextual_rows": 216,
+    "contextual_rows_excluded_from_resource_fairness": 216,
+    "evidence_rows": 792,
+    "exact_pairing": true,
+    "maps": 12,
+    "missions": 48,
+    "planner_seed_units": 360,
+    "provenance_frozen": true,
+    "raw_rows": 864,
+    "timing_complete": true
+  },
+  "protocol_deviations": [
+    {
+      "consequence": "preregistered success noninferiority is not testable; 3/3 is secondary",
+      "executed": 3,
+      "frozen_protocol": 5,
+      "item": "robust mission success seed count"
+    },
+    {
+      "consequence": "full resource-fairness claim is not testable",
+      "executed": "R1 resident-node matching only",
+      "frozen_protocol": "R1/R2/R3",
+      "item": "resource regimes"
+    }
+  ],
+  "raw_csv": "results/exp9_confirmation/confirmation/raw.csv",
+  "raw_rows": 864,
+  "raw_sha256": "4680a4ba6dc2a20a85514429e40341faee480c628d3bad062528a2f6a9fb0e37",
+  "robust_success_test": "two-sided paired sign-flip with one sign per map; exact paired McNemar retained only as an unclustered sensitivity analysis",
+  "success_estimands": {
+    "mission_success_rate": "mean difference of within-mission planner-seed success proportions",
+    "preregistered_robust": "all 5/5 seeds succeed; not testable in the executed data",
+    "secondary_robust": "all 3/3 observed seeds succeed"
+  }
+}

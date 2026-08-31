@@ -1,0 +1,9 @@
+map,n_targets,ablation_design,comparison,n_paired_missions,success_definition,proposed_only_success,baseline_only_success,discordant_pairs,mcnemar_exact_p,holm_mcnemar_p,significant
+bottleneck,9,cumulative,MIRA-PRM vs +Inspection,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,9,cumulative,MIRA-PRM vs +Mission,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,9,cumulative,MIRA-PRM vs +Structure,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,9,cumulative,MIRA-PRM vs Uniform-PRM,50,all configured planner seeds succeed,14,0,14,0.0001220703125,0.0009765625,True
+bottleneck,9,leave_one_out,MIRA-PRM vs −Feedback,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,9,leave_one_out,MIRA-PRM vs −Inspection,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,9,leave_one_out,MIRA-PRM vs −Mission,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,9,leave_one_out,MIRA-PRM vs −Structure,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False

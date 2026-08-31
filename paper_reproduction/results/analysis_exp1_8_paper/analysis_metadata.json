@@ -1,0 +1,17 @@
+{
+  "scope": "Exp.1--8 full-scale development campaigns only",
+  "canonical_inputs": [
+    "results/exp1_mission_scale/raw.csv",
+    "results/exp2_query_learning/raw.csv",
+    "results/exp3_matched_budget/raw.csv",
+    "results/exp4_target_distribution/raw.csv",
+    "results/exp5_dynamic_repair/raw.csv",
+    "results/exp6_ablation/raw.csv",
+    "results/exp7_extended_benchmark/raw.csv",
+    "results/exp8_parameter_robustness/raw.csv"
+  ],
+  "independent_unit": "mission within exact experimental condition",
+  "seed_handling": "aggregate planner seeds before mission-level summaries and inference",
+  "output_directory": "results/analysis_exp1_8_paper",
+  "script_sha256": "ddaab6f847466550c424569ec2fce6183d40bdbcb9ab6912beb727107b9f076f"
+}

@@ -1,0 +1,4 @@
+closure,comparison,analysis_unit,n_pairs,evidence_grade,mean_success_rate_difference,difference_ci95_low,difference_ci95_high,rank_biserial,wilcoxon_stat,wilcoxon_p,holm_wilcoxon_p,significant
+gate_lower,local_repair vs full_rebuild,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+gate_upper,local_repair vs full_rebuild,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+pcs_aisle,local_repair vs full_rebuild,mission seed-aggregated success rate,20,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False

@@ -1,0 +1,9 @@
+map,n_targets,ablation_design,comparison,analysis_unit,n_pairs,evidence_grade,mean_success_rate_difference,difference_ci95_low,difference_ci95_high,rank_biserial,wilcoxon_stat,wilcoxon_p,holm_wilcoxon_p,significant
+bottleneck,9,cumulative,MIRA-PRM vs +Inspection,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+bottleneck,9,cumulative,MIRA-PRM vs +Mission,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+bottleneck,9,cumulative,MIRA-PRM vs +Structure,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+bottleneck,9,cumulative,MIRA-PRM vs Uniform-PRM,mission seed-aggregated success rate,50,inferential,0.02500000000000001,0.01333333333333334,0.03666666666666669,1.0,0.0,0.0002747267638079423,0.0021978141104635382,True
+bottleneck,9,leave_one_out,MIRA-PRM vs −Feedback,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+bottleneck,9,leave_one_out,MIRA-PRM vs −Inspection,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+bottleneck,9,leave_one_out,MIRA-PRM vs −Mission,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False
+bottleneck,9,leave_one_out,MIRA-PRM vs −Structure,mission seed-aggregated success rate,50,inferential,0.0,0.0,0.0,0.0,0.0,1.0,1.0,False

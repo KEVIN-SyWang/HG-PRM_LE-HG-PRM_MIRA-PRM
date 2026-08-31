@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software repository and the publication corresponding to
+  the planner or data you use. See CITATION.md for complete references.
+title: "HG-PRM, LE-HG-PRM, and MIRA-PRM"
+type: software
+authors:
+  - family-names: "Wang"
+    given-names: "Gongsen"
+  - family-names: "Wang"
+    given-names: "Siyuan"
+  - family-names: "Wang"
+    given-names: "Xinyuan"
+  - family-names: "Wen"
+    given-names: "Yuhan"
+  - family-names: "Tian"
+    given-names: "Zhen"
+  - family-names: "Yang"
+    given-names: "Feng"
+  - family-names: "Lee"
+    given-names: "Hoi Leong"
+version: "1.1.0"
+date-released: 2026-08-31
+repository-code: "https://github.com/KEVIN-SyWang/HG-LEHG-MIRA-PRM"
+license: MIT
+keywords:
+  - probabilistic roadmap
+  - robot path planning
+  - sampling-based planning
+  - mobile inspection
+  - HG-PRM
+  - LE-HG-PRM
+  - MIRA-PRM
+abstract: >-
+  Research software, experimental data, and reproducibility materials for
+  HG-PRM, LE-HG-PRM, and MIRA-PRM in two-dimensional occupancy-grid planning.

@@ -1,0 +1,9 @@
+experiment,relative_path,sha256,rows,columns,mode,mission_ids,planner_seeds,endpoint_rule
+exp1_mission_scale,results/exp1_mission_scale/raw.csv,a3781184d1419149579372dcab598b14e6170bfcb340e143535a5c864175d9e8,50400,61,paper,50,12,raw planner-run record
+exp2_query_learning,results/exp2_query_learning/raw.csv,e9f6c7bd417e78078edd5bbed811ad979555934a93d5d4a5327ec1839e2a8594,27648,45,paper,12,12,48 query rows collapsed to one endpoint per algorithm-mission-seed
+exp3_matched_budget,results/exp3_matched_budget/raw.csv,cecdc230da731cb6331d362f87f3898029ab8bc96397c335192ea5a569f84bf6,25200,64,paper,50,12,raw planner-run record
+exp4_target_distribution,results/exp4_target_distribution/raw.csv,657dea331e900bd8fbb78263112e590a532d7d4b397b35458ae82a41046361ef,14400,61,paper,50,12,raw planner-run record
+exp5_dynamic_repair,results/exp5_dynamic_repair/raw.csv,dce4778a8d774f57d12785ef315a8742760281eba992c73fa7db7e09756fd843,7680,39,paper,60,8,change event plus complete post-change tail collapsed per algorithm-closure-mission-seed
+exp6_ablation,results/exp6_ablation/raw.csv,1413dbdc9b29acabb2cc97345ea03d06cddf1b2698bf2e5182b94ed473c76015,6000,60,paper,50,12,raw planner-run record
+exp7_extended_benchmark,results/exp7_extended_benchmark/raw.csv,b7a0e07a3fe8e5a7b02ff5f9c842aba740d049348ea536ca30c86c4f39072f51,7920,62,paper,30,8,raw planner-run record
+exp8_parameter_robustness,results/exp8_parameter_robustness/raw.csv,dce267659dab55c48507b68056b2976ca9e5dd897c2ed670287ff98102a75bbb,3200,61,paper,20,8,raw planner-run record

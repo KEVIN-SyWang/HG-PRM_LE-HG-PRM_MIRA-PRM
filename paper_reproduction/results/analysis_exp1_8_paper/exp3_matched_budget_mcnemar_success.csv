@@ -1,0 +1,25 @@
+map,n_targets,pattern,total_budget,comparison_scope,comparison,n_paired_missions,success_definition,proposed_only_success,baseline_only_success,discordant_pairs,mcnemar_exact_p,holm_mcnemar_p,significant
+bottleneck,8,cross_zone,40,matched_resident,MIRA-PRM vs Mission-static,50,all configured planner seeds succeed,32,1,33,7.916241884231567e-09,1.5832483768463135e-07,True
+bottleneck,8,cross_zone,40,matched_resident,MIRA-PRM vs PRM,50,all configured planner seeds succeed,37,0,37,1.4551915228366852e-11,3.346940502524376e-10,True
+bottleneck,8,cross_zone,40,matched_resident,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,32,3,35,4.176981747150421e-07,7.518567144870758e-06,True
+bottleneck,8,cross_zone,40,matched_resident,MIRA-PRM vs Structure-PRM,50,all configured planner seeds succeed,34,1,35,2.0954757928848267e-09,4.400499165058136e-08,True
+bottleneck,8,cross_zone,70,matched_resident,MIRA-PRM vs Mission-static,50,all configured planner seeds succeed,13,3,16,0.021270751953125,0.29779052734375,False
+bottleneck,8,cross_zone,70,matched_resident,MIRA-PRM vs PRM,50,all configured planner seeds succeed,39,0,39,3.637978807091713e-12,8.731149137020111e-11,True
+bottleneck,8,cross_zone,70,matched_resident,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,8,1,9,0.0390625,0.5078125,False
+bottleneck,8,cross_zone,70,matched_resident,MIRA-PRM vs Structure-PRM,50,all configured planner seeds succeed,19,1,20,4.00543212890625e-05,0.0006809234619140625,True
+bottleneck,8,cross_zone,100,matched_resident,MIRA-PRM vs Mission-static,50,all configured planner seeds succeed,1,0,1,1.0,1.0,False
+bottleneck,8,cross_zone,100,matched_resident,MIRA-PRM vs PRM,50,all configured planner seeds succeed,37,0,37,1.4551915228366852e-11,3.346940502524376e-10,True
+bottleneck,8,cross_zone,100,matched_resident,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,2,0,2,0.5,1.0,False
+bottleneck,8,cross_zone,100,matched_resident,MIRA-PRM vs Structure-PRM,50,all configured planner seeds succeed,11,0,11,0.0009765625,0.015625,True
+bottleneck,8,cross_zone,150,matched_resident,MIRA-PRM vs Mission-static,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,8,cross_zone,150,matched_resident,MIRA-PRM vs PRM,50,all configured planner seeds succeed,26,0,26,2.9802322387695312e-08,5.662441253662109e-07,True
+bottleneck,8,cross_zone,150,matched_resident,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,1,0,1,1.0,1.0,False
+bottleneck,8,cross_zone,150,matched_resident,MIRA-PRM vs Structure-PRM,50,all configured planner seeds succeed,4,0,4,0.125,1.0,False
+bottleneck,8,cross_zone,250,matched_resident,MIRA-PRM vs Mission-static,50,all configured planner seeds succeed,1,0,1,1.0,1.0,False
+bottleneck,8,cross_zone,250,matched_resident,MIRA-PRM vs PRM,50,all configured planner seeds succeed,8,0,8,0.0078125,0.1171875,False
+bottleneck,8,cross_zone,250,matched_resident,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,8,cross_zone,250,matched_resident,MIRA-PRM vs Structure-PRM,50,all configured planner seeds succeed,2,0,2,0.5,1.0,False
+bottleneck,8,cross_zone,400,matched_resident,MIRA-PRM vs Mission-static,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,8,cross_zone,400,matched_resident,MIRA-PRM vs PRM,50,all configured planner seeds succeed,4,0,4,0.125,1.0,False
+bottleneck,8,cross_zone,400,matched_resident,MIRA-PRM vs PRM*,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False
+bottleneck,8,cross_zone,400,matched_resident,MIRA-PRM vs Structure-PRM,50,all configured planner seeds succeed,0,0,0,1.0,1.0,False

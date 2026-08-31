@@ -1,0 +1,22 @@
+claim,comparison,campaign,status,gate_result,reason,n_maps,n_missions,n_seed_pairs,budget_value
+preregistered_success_noninferiority_5of5,MIRA-PRM vs PRM,unseen_core,not_testable,not_testable,"frozen protocol requires 5/5 robust mission success, but the executed campaign contains 3 planner seeds",12,48,144,
+secondary_robust_3of3_success,MIRA-PRM vs PRM,unseen_core,supported,pass,secondary 3/3 map-by-mission clustered CI clears the -2 pp margin; this does not replace the preregistered 5/5 endpoint,12,48,144,
+speed_e2e_wall,MIRA-PRM vs PRM,unseen_core,not_proven,fail,map-by-mission speed point threshold or PAR-2 noninferiority is not met,8,32,81,
+unseen_path_generalization,MIRA-PRM vs PRM,unseen_core,not_proven,fail,map-by-mission path effect misses at least one registered gate,8,32,81,
+safety_clearance_noninferiority,MIRA-PRM vs PRM,unseen_core,proven,pass,zero safety-counter violations and both mission-level clustered clearance CIs clear -0.25 cell,8,32,81,
+preregistered_success_noninferiority_5of5,MIRA-PRM vs PRM*,unseen_core,not_testable,not_testable,"frozen protocol requires 5/5 robust mission success, but the executed campaign contains 3 planner seeds",12,48,144,
+secondary_robust_3of3_success,MIRA-PRM vs PRM*,unseen_core,supported,pass,secondary 3/3 map-by-mission clustered CI clears the -2 pp margin; this does not replace the preregistered 5/5 endpoint,12,48,144,
+speed_e2e_wall,MIRA-PRM vs PRM*,unseen_core,supported,fail,"speed point threshold is met, but at least one clustered/Holm/PAR-2 gate is not",8,32,88,
+unseen_path_generalization,MIRA-PRM vs PRM*,unseen_core,not_proven,fail,map-by-mission path effect misses at least one registered gate,8,32,88,
+safety_clearance_noninferiority,MIRA-PRM vs PRM*,unseen_core,proven,pass,zero safety-counter violations and both mission-level clustered clearance CIs clear -0.25 cell,8,32,88,
+preregistered_success_noninferiority_5of5,MIRA-PRM vs LE-HG-PRM,unseen_core,not_testable,not_testable,"frozen protocol requires 5/5 robust mission success, but the executed campaign contains 3 planner seeds",12,48,144,
+secondary_robust_3of3_success,MIRA-PRM vs LE-HG-PRM,unseen_core,supported,pass,secondary 3/3 map-by-mission clustered CI clears the -2 pp margin; this does not replace the preregistered 5/5 endpoint,12,48,144,
+speed_e2e_wall,MIRA-PRM vs LE-HG-PRM,unseen_core,supported,fail,"speed point threshold is met, but at least one clustered/Holm/PAR-2 gate is not",7,27,70,
+unseen_path_generalization,MIRA-PRM vs LE-HG-PRM,unseen_core,not_proven,fail,map-by-mission path effect misses at least one registered gate,7,27,70,
+safety_clearance_noninferiority,MIRA-PRM vs LE-HG-PRM,unseen_core,proven,pass,zero safety-counter violations and both mission-level clustered clearance CIs clear -0.25 cell,7,27,70,
+resident_node_fairness_budget,MIRA-PRM / PRM / PRM*,matched_resident,proven,pass,"mission-aggregated audit of matched resident-node ceiling, safety counters, and raw compliance flags",6,12,24,72
+resident_node_fairness_budget,MIRA-PRM / PRM / PRM*,matched_resident,proven,pass,"mission-aggregated audit of matched resident-node ceiling, safety counters, and raw compliance flags",6,12,24,120
+resident_node_fairness_budget,MIRA-PRM / PRM / PRM*,matched_resident,proven,pass,"mission-aggregated audit of matched resident-node ceiling, safety counters, and raw compliance flags",6,12,24,168
+resident_node_fairness,MIRA-PRM / PRM / PRM*,matched_resident,proven,pass,3/3 registered resident-node budgets pass the narrow R1 audit,6,12,24,
+resource_fairness,MIRA-PRM / PRM / PRM*,matched_resident,not_testable,not_testable,only R1 resident-node matching was executed; matched collision-check and end-to-end-time regimes remain unrun,6,12,24,
+overall_confirmation,MIRA-PRM vs all registered baselines,unseen_core + matched_resident,not_proven,fail,"preregistered 5/5 success is not testable, full resource fairness is unrun, and the registered path gate is not cleared",12,48,144,

@@ -1,0 +1,8 @@
+{
+  "timing_schema": {
+    "v20_external_dual_clock": "external_dual_clock"
+  },
+  "clearance_schema": {
+    "v20_full_segment_supercover_edt": "full_segment_supercover_edt"
+  }
+}

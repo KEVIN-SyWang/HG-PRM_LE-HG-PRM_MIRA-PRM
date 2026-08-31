@@ -1,0 +1,10 @@
+metric,baseline,baseline_value,mira_value,n_missions,n_maps,aggregation,baseline_column,mira_column
+success_rate,PRM,0.5694444444444375,0.6666666666666875,48,12,mean of paired mission values,mission_success_rate_baseline,mission_success_rate_mira
+success_rate,PRM*,0.6180555555555625,0.6666666666666875,48,12,mean of paired mission values,mission_success_rate_baseline,mission_success_rate_mira
+success_rate,LE-HG-PRM,0.486111111111125,0.6666666666666875,48,12,mean of paired mission values,mission_success_rate_baseline,mission_success_rate_mira
+wall_time,PRM,0.0225965734375,0.033369190625,32,8,mean of paired mission values,median_wall_baseline_common_seconds,median_wall_mira_common_seconds
+wall_time,PRM*,0.040086809375000004,0.0334197140625,32,8,mean of paired mission values,median_wall_baseline_common_seconds,median_wall_mira_common_seconds
+wall_time,LE-HG-PRM,0.16933307407407408,0.032284072222222224,27,7,mean of paired mission values,median_wall_baseline_common_seconds,median_wall_mira_common_seconds
+par2,PRM,51.67953920208263,40.02242312291528,48,12,mean of paired mission values,mean_par2_baseline_seconds,mean_par2_mira_seconds
+par2,PRM*,45.85832428819305,40.02242312291528,48,12,mean of paired mission values,mean_par2_baseline_seconds,mean_par2_mira_seconds
+par2,LE-HG-PRM,61.75305670902782,40.02242312291528,48,12,mean of paired mission values,mean_par2_baseline_seconds,mean_par2_mira_seconds

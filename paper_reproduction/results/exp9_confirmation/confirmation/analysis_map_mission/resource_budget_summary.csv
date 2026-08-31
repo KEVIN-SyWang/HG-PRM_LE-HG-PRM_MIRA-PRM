@@ -1,0 +1,13 @@
+campaign,budget_value,algorithm,comparison_scope,budget_scope,n_maps,n_missions,n_seed_rows,mean_mission_success_rate,all_observed_seeds_success_rate,median_success_wall_seconds,median_success_path_length,mean_logical_collision_checks,median_final_nodes,max_final_nodes,budget_compliant_all,collision_cells_sum,out_of_bounds_cells_sum,invalid_segments_sum,goal_mismatch_count_sum
+matched_resident,72,LE-HG-PRM,per_query_context,per_query_rebuilt_nodes,6,12,24,0.375,0.333333333333,0.1677953,513.69235225,5261.625,72,72,True,0,0,0,0
+matched_resident,72,MIRA-PRM,matched_resident,max_resident_nodes,6,12,24,0.5,0.416666666667,0.03710575,527.833775837,315.916666667,71.75,72,True,0,0,0,0
+matched_resident,72,PRM,matched_resident,max_resident_nodes,6,12,24,0.416666666667,0.333333333333,0.02140975,513.699413087,449.708333333,72,72,True,0,0,0,0
+matched_resident,72,PRM*,matched_resident,max_resident_nodes,6,12,24,0.541666666667,0.5,0.0361336,516.895791043,1103.29166667,72,72,True,0,0,0,0
+matched_resident,120,LE-HG-PRM,per_query_context,per_query_rebuilt_nodes,6,12,24,0.583333333333,0.5,0.170845725,536.209452205,8229.625,120,120,True,0,0,0,0
+matched_resident,120,MIRA-PRM,matched_resident,max_resident_nodes,6,12,24,0.666666666667,0.666666666667,0.03561155,580.571805024,451.375,79,120,True,0,0,0,0
+matched_resident,120,PRM,matched_resident,max_resident_nodes,6,12,24,0.625,0.583333333333,0.02475215,538.076967448,714.666666667,120,120,True,0,0,0,0
+matched_resident,120,PRM*,matched_resident,max_resident_nodes,6,12,24,0.666666666667,0.666666666667,0.041598625,535.883606027,1903.83333333,120,120,True,0,0,0,0
+matched_resident,168,LE-HG-PRM,per_query_context,per_query_rebuilt_nodes,6,12,24,0.666666666667,0.666666666667,0.1992763,530.41501021,11122.6666667,168,168,True,0,0,0,0
+matched_resident,168,MIRA-PRM,matched_resident,max_resident_nodes,6,12,24,0.666666666667,0.666666666667,0.03985615,545.770258053,582.791666667,99.5,168,True,0,0,0,0
+matched_resident,168,PRM,matched_resident,max_resident_nodes,6,12,24,0.583333333333,0.5,0.027947925,537.393365272,962.458333333,168,168,True,0,0,0,0
+matched_resident,168,PRM*,matched_resident,max_resident_nodes,6,12,24,0.75,0.666666666667,0.0580771,566.914786956,2806.5,168,168,True,0,0,0,0
