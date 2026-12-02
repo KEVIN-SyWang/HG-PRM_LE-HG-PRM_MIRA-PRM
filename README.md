@@ -128,6 +128,10 @@ python run_all.py --mode paper --figures-only
 
 A complete paper-profile rerun is available through `python run_all.py --mode paper`; it is substantially more expensive than validating or reanalyzing the delivered data. See [`paper_reproduction/README.md`](paper_reproduction/README.md) for the evidence hierarchy and exact output locations.
 
+## R12 figure reproduction
+
+The [figure scripts and reproduction guide](paper_reproduction/jksuci_r12_figures/README.md) reproduce two Native guide-rescue figures and two supplementary timing figures. They require an authorized copy of the frozen R3.1 verification archive.
+
 ## Data for the dumbbell and raincloud plots
 
 The plotting inputs are deliberately exported as ordinary CSV files so the figures can be redrawn in Origin, R, Python, or other software:

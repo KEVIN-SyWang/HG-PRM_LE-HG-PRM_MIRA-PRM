@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+replay/
+data/
+outputs/
+*.csv
+*.eps
+*.pdf
+*.png
+*.zip
