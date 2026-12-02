@@ -6,10 +6,6 @@ import json
 from xml.etree import ElementTree
 import zlib
 
-import pandas as pd
-
-from confirmation_contract import preflight
-from resume_paper_mode_from_exp5 import PAPER_ROW_COUNTS
 ROOT = Path(__file__).resolve().parent
 
 
@@ -56,6 +52,11 @@ def _validate_figure(path):
 def validate(mode="paper", check_original=False):
     if mode != "paper":
         raise ValueError("This validator checks the delivered paper-profile data; use smoke_test.py for code checks.")
+    import pandas as pd
+
+    from confirmation_contract import preflight
+    from resume_paper_mode_from_exp5 import PAPER_ROW_COUNTS
+
     hashes=json.loads((ROOT/"provenance/raw_checksums.json").read_text())
     for name, expected in (hashes.items() if check_original else []):
         actual=hashlib.sha256((ROOT/name).read_bytes()).hexdigest()
@@ -93,4 +94,17 @@ def validate(mode="paper", check_original=False):
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--mode",default="paper",choices=["paper","quick"])
     p.add_argument("--check-original",action="store_true")
-    args=p.parse_args();validate(args.mode,args.check_original)
+    p.add_argument("--r12-archive", type=Path, help="verify the frozen R3.1 archive used by the R12 figures")
+    args=p.parse_args()
+    if args.r12_archive is None:
+        validate(args.mode,args.check_original)
+    else:
+        from jksuci_r12_figures.workflow import verify_archive
+
+        if args.check_original or args.mode != "paper":
+            p.error("--r12-archive is a separate validation and does not use --check-original or --mode quick")
+        try:
+            sha256 = verify_archive(args.r12_archive)
+        except (OSError, ValueError) as exc:
+            p.exit(1, f"{exc}\n")
+        print(json.dumps({"r12_archive_verified": True, "sha256": sha256}))

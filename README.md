@@ -130,7 +130,13 @@ A complete paper-profile rerun is available through `python run_all.py --mode pa
 
 ## R12 figure reproduction
 
-The [figure scripts and reproduction guide](paper_reproduction/jksuci_r12_figures/README.md) reproduce two Native guide-rescue figures and two supplementary timing figures. They require an authorized copy of the frozen R3.1 verification archive.
+The [R12 reproduction guide](paper_reproduction/jksuci_r12_figures/README.md)
+lists the programs for the two Native guide-rescue figures and the two
+supplementary timing figures. With an authorized copy of the frozen R3.1
+verification archive, verify it with
+`python paper_reproduction/validate_results.py --r12-archive PATH_TO_ESM_1.zip`
+and reproduce all four figures with
+`python paper_reproduction/run_all.py --mode r12-figures --archive PATH_TO_ESM_1.zip --out PATH_TO_NEW_OUTPUT`.
 
 ## Data for the dumbbell and raincloud plots
 

@@ -24,8 +24,6 @@ from pathlib import Path
 import pandas as pd
 
 from mira_prm import __version__
-from mira_prm.baselines import algorithms_for
-from mira_prm.config import ExperimentConfig
 
 
 ROOT = Path(__file__).resolve().parent
@@ -72,6 +70,8 @@ def _source_digest() -> str:
 
 
 def _write_run_metadata(mode: str) -> None:
+    from mira_prm.config import ExperimentConfig
+
     cfg = ExperimentConfig(mode=mode)
     packages: dict[str, str] = {}
     for package in ("numpy", "scipy", "matplotlib", "pandas", "openpyxl"):
@@ -364,20 +364,32 @@ def main(
 def _parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument(
-        "--mode", choices=["quick", "paper"], default="quick"
+        "--mode", choices=["quick", "paper", "r12-figures"], default="quick"
     )
     parser.add_argument(
         "--figures-only",
         action="store_true",
         help="skip experiments/statistical analysis and refresh figures only",
     )
+    parser.add_argument("--archive", type=Path, help="authorized R3.1 archive for r12-figures mode")
+    parser.add_argument("--out", type=Path, help="new output directory for r12-figures mode")
     args = parser.parse_args()
+    if args.mode == "r12-figures":
+        if args.archive is None or args.out is None or args.figures_only:
+            parser.error("r12-figures requires --archive and --out and does not use --figures-only")
+    elif args.archive is not None or args.out is not None:
+        parser.error("--archive and --out require --mode r12-figures")
     return args
 
 
 if __name__ == "__main__":
     arguments = _parse_args()
-    main(
-        mode=arguments.mode,
-        skip_experiments=arguments.figures_only,
-    )
+    if arguments.mode == "r12-figures":
+        from jksuci_r12_figures.workflow import render_all
+
+        try:
+            render_all(arguments.archive, arguments.out)
+        except (OSError, ValueError) as exc:
+            sys.exit(str(exc))
+    else:
+        main(mode=arguments.mode, skip_experiments=arguments.figures_only)

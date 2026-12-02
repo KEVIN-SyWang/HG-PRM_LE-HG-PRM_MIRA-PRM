@@ -1,9 +1,8 @@
 # MIRA-PRM figure reproduction
 
 These scripts reproduce four figures from the R12 fixed-route evaluation.
-They read the frozen R3.1
-records and perform descriptive checks and plotting. The earlier planner
-and its experiment scripts are separate parts of this repository.
+They read frozen R3.1 records for descriptive checks and plotting. The
+earlier planner and its experiment scripts serve the preceding experiments.
 
 | Manuscript figure | Code |
 | --- | --- |
@@ -11,6 +10,11 @@ and its experiment scripts are separate parts of this repository.
 | Fig. 14, Native within-stream guide use and paired effects | `native_rescue/render.py` |
 | Fig. S19, request charges by delivery source | `timing_variability/render.py` |
 | Fig. S20, within-stream technical timing ranges | `timing_variability/render.py` |
+
+The updated `../run_all.py` runs the complete workflow, and
+`../validate_results.py` can independently check the archive's SHA-256.
+`workflow.py` handles archive verification and orchestration.
+`native_examples/geometry.py` checks the recorded path geometry.
 
 ## Inputs
 
@@ -32,10 +36,19 @@ member hashes and match map, mission, seed, method and request identities.
 
 ## Run
 
-Use Python 3.12, Arial, and Poppler's `pdftops` on PATH. Install the pinned
-plotting dependencies with `python -m pip install -r requirements.txt`.
-From this directory in PowerShell, set the paths to the authorized archive
-and a new private output directory.
+Use Python 3.12, Arial, and Poppler's `pdftops` on PATH. From the
+repository root, install the pinned plotting dependencies and run:
+
+```bash
+python -m pip install -r paper_reproduction/jksuci_r12_figures/requirements.txt
+python paper_reproduction/validate_results.py --r12-archive "/path/to/ESM_1.zip"
+python paper_reproduction/run_all.py --mode r12-figures --archive "/path/to/ESM_1.zip" --out "/path/to/new-private-output"
+```
+
+The output directory must be new. The workflow writes the source rows and
+finished figures together after all stages succeed.
+
+To run steps individually, use the following from this directory in PowerShell.
 
 ```powershell
 $archive = '<path to original ESM_1.zip>'

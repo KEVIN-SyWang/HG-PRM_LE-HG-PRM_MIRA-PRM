@@ -72,6 +72,13 @@ The main outputs are:
 - `results/exp9_confirmation/confirmation/analysis_map_mission/`;
 - `results/comparison_exports/paper_plot_data/`.
 
+## R12 figures from frozen R3.1 records
+
+The [R12 workflow](jksuci_r12_figures/README.md) verifies the authorized
+verification ZIP and renders Fig. 13–14 and Fig. S19–S20 into a new output
+directory. Its inputs and outputs are separate from the files under
+`results/` above.
+
 ## Dumbbell and raincloud source data
 
 The paper-facing comparison exports are under `results/comparison_exports/paper_plot_data/`.
